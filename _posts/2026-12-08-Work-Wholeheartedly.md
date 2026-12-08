@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "📖 Work Wholeheartedly Timothy Keller Sermon | Working Wholeheartedly: A Sermon by Timothy Keller"
+title: "全心으로 일하라 | Working Wholeheartedly"
 date: 2026-12-08 09:00:22 +0900
 permalink: /sermon/2026-12-08-Work-Wholeheartedly/
-excerpt: "'Work Wholeheartedly Timothy Keller Sermon' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
+excerpt: "'Work Wholeheartedly' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
 image: "/images/header-2026-12-08.jpg"
 
 ---
