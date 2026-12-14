@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "📖 What Does The Talmud Say About Jesus Rabbi Daniel Rowe Answers Theological | Jesus in the Talmud: Theological Perspectives from Rabbi Daniel Rowe"
+title: "탈무드는 예수에 대해 무엇이라고 말하는가 | Jesus in the Talmud: Theological Perspectives"
 date: 2026-12-14 09:00:29 +0900
 permalink: /sermon/2026-12-14-What-Does-The-Talmud/
 excerpt: "'What Does The Talmud Say About Jesus Rabbi Daniel Rowe Answers Theological' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
