@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "📖 Tax The Rich And Then What 85 Years Later Safer Skies | Taxing the Rich and Beyond: Safer Skies 85 Years Later"
+title: "부자 과세: 그 다음은? | Taxing the Rich and Beyond"
 date: 2026-12-15 09:00:29 +0900
 permalink: /sermon/2026-12-15-Tax-The-Rich-And-The/
 excerpt: "'Tax The Rich And Then What 85 Years Later Safer Skies' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
