@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "📖 Dennis Prager Had Three Choices after His Accident | Three Paths After the Accident: The Dennis Prager Story"
+title: "세 갈래 길 | Three Paths After the Accident"
 date: 2026-12-16 09:00:24 +0900
 permalink: /sermon/2026-12-16-Dennis-Prager-Had-Th/
 excerpt: "'Dennis Prager Had Three Choices after His Accident' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
