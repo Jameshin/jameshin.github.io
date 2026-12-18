@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "📖 After October 7 Choosing Marriage and Building a Life of Purpose I Eliya Cohen and Ziv Abud Cohen | Beyond October 7: Choosing Love and a Life of Purpose — Eliya Cohen & Ziv Abud Cohen"
+title: "10월 7일 이후 결혼을 선택하고 인생의 목표를 세우다 | Beyond October 7: Choosing Love and a Life of Purpose"
 date: 2026-12-18 09:00:30 +0900
 permalink: /sermon/2026-12-18-After-October-7-Choo/
 excerpt: "'After October 7 Choosing Marriage and Building a Life of Purpose I Eliya Cohen and Ziv Abud Cohen' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
