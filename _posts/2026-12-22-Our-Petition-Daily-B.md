@@ -1,9 +1,9 @@
 ---
 layout: post
-title: "📖 Our Petition Daily Bread Timothy Keller Sermon | Our Daily Bread: A Sermon by Timothy Keller"
+title: "일용할 양식에 대한 우리의 청원 | Our Daily Bread"
 date: 2026-12-22 09:00:19 +0900
 permalink: /sermon/2026-12-22-Our-Petition-Daily-B/
-excerpt: "'Our Petition Daily Bread Timothy Keller Sermon' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
+excerpt: "'Our Petition Daily Bread Timothy Keller' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
 image: "/images/header-2026-12-22.jpg"
 
 ---
