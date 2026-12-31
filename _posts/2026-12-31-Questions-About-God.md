@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "📖 Questions About God Most People Are Afraid to Ask Theological with Shabbos Kestenbaum | 12 Forbidden Questions About God with Shabbos Kestenbaum"
+title: "대부분의 사람들이 묻기 두려워하는 신에 대한 질문들  | Questions About God Most People Are Afraid to Ask Theological"
 date: 2026-12-31 09:35:54 +0900
 permalink: /sermon/2026-12-31-Questions-About-God/
 excerpt: "'Questions About God Most People Are Afraid to Ask Theological with Shabbos Kestenbaum' 영상의 전문 내용과 한글/영어 핵심 묵상 포인트를 전해드립니다."
